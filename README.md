@@ -1,30 +1,39 @@
-# Hi there, I'm JAKES010 👋
+<p align="center">
+  <h1 align="center">Hey, I'm JAKES010 👋</h1>
+  <p align="center"><strong>Aspiring Full-Stack Developer</strong></p>
+  <p align="center">Learning with purpose. Building with care. Growing into a developer people can trust.</p>
+</p>
 
-### 🚀 Aspiring Full Stack Developer
-> Currently learning, building, and breaking things on my journey to master software engineering.
-
----
-
-### 🔮 My Journey & Focus
-
-- 💻 **Foundations:** Learning to build responsive web interfaces and structuring clean database systems.
-- ⚡ **Growth Mindset:** Focusing on mastering clean code patterns, problem-solving, and logic pathways.
-- 🛠️ **Hands-on Practice:** Turning concepts into functional code through daily building and experimentation.
+<p align="center">
+  <a href="mailto:samjakes844@gmail.com">Email</a> ·
+  <a href="https://github.com/JAKES010">GitHub</a>
+</p>
 
 ---
 
-### 📊 Learning Roadmap
+## My goal
 
-| Current Phase | Core Concepts | Learning Goals |
-| :--- | :--- | :--- |
-| 🎨 **Frontend Fundamentals** | Layouts & Styling | Building smooth, responsive user interfaces |
-| ⚙️ **Backend Logic** | Server Architecture & APIs | Handling data flow and server-side operations |
-| 🗄️ **Databases & Tools** | Data Storage & Version Control | Managing databases and tracking projects via Git |
+I’m working toward becoming an **efficient, trustworthy developer**: someone who writes clear code, follows through, and builds software people can rely on. I’m currently learning full-stack development and turning what I learn into practical projects.
 
----
+## What I’m focused on
 
-### 🌐 Let's Connect
+- Building responsive, easy-to-use web interfaces
+- Learning how backend systems and databases fit together
+- Improving my problem-solving, clean-code habits, and use of Git
+- Practicing by building, reviewing, and improving real projects
 
-* 📧 **Direct Contact:** Feel free to reach out via [samjakes844@gmail.com](mailto:samjakes844@gmail.com)
-* 🖥️ **Code Showcases:** Check out my repositories tab above to see what I am currently working on! , also available for contributions 
+## How I want to work
 
+> Understand the problem. Keep the solution clear. Deliver work others can depend on.
+
+I believe efficiency comes from making good decisions and keeping code understandable—not from rushing. I want every project to strengthen both my technical skills and the trust people can place in my work.
+
+## Projects
+
+I’m using my repositories to document what I’m learning and what I can build. Take a look at my [GitHub repositories](https://github.com/JAKES010?tab=repositories) to see my latest work.
+
+## Let’s connect
+
+Have an idea, feedback, or an opportunity to collaborate? [Send me an email](mailto:samjakes844@gmail.com), or find me on [GitHub](https://github.com/JAKES010).
+
+<p align="center"><em>Learn consistently. Build responsibly. Earn trust through the work.</em></p>
