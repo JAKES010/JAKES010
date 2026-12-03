@@ -22,6 +22,18 @@ I’m working toward becoming an **efficient, trustworthy developer**: someone w
 - Improving my problem-solving, clean-code habits, and use of Git
 - Practicing by building, reviewing, and improving real projects
 
+## Tools & technologies
+
+<p align="center">
+  <strong>Using</strong><br />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,go,react,nextjs,express,vue,angular,tailwind,django,flask,fastapi,mysql,postgres,git,github,vscode,vercel&perline=7" alt="JavaScript, TypeScript, Python, Go, React, Next.js, Express, Vue, Angular, Tailwind CSS, Django, Flask, FastAPI, MySQL, PostgreSQL, Git, GitHub, VS Code, and Vercel" />
+</p>
+
+<p align="center">
+  <strong>Currently learning</strong><br />
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs&perline=3" alt="HTML, CSS, and Node.js" />
+</p>
+
 ## How I want to work
 
 > Understand the problem. Keep the solution clear. Deliver work others can depend on.
