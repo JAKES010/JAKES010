@@ -24,22 +24,22 @@ I’m working toward becoming an **efficient, trustworthy developer**: someone w
 
 ## Tools & technologies
 
-<p><strong>Languages</strong><br />
+<p align="center"><strong>Languages</strong><br />
 <img src="https://skillicons.dev/icons?i=js,ts,py,go" alt="JavaScript, TypeScript, Python, and Go" /></p>
 
-<p><strong>Frontend</strong><br />
+<p align="center"><strong>Frontend</strong><br />
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,tailwind" alt="React, Next.js, Vue, Angular, and Tailwind CSS" /></p>
 
-<p><strong>Backend</strong><br />
+<p align="center"><strong>Backend</strong><br />
 <img src="https://skillicons.dev/icons?i=express,django,flask,fastapi" alt="Express, Django, Flask, and FastAPI" /></p>
 
-<p><strong>Databases</strong><br />
+<p align="center"><strong>Databases</strong><br />
 <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL and PostgreSQL" /></p>
 
-<p><strong>Tools &amp; deployment</strong><br />
+<p align="center"><strong>Tools &amp; deployment</strong><br />
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, Visual Studio Code, and Vercel" /></p>
 
-<p><strong>Currently learning</strong><br />
+<p align="center"><strong>Currently learning</strong><br />
 <img src="https://skillicons.dev/icons?i=html,css,nodejs" alt="HTML, CSS, and Node.js" /></p>
 
 ## How I want to work
