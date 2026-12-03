@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="mailto:samjakes844@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/elaigwu-samuel-a0a043454/">LinkedIn</a> ·
   <a href="https://github.com/JAKES010">GitHub</a>
 </p>
 
@@ -54,6 +55,6 @@ I’m using my repositories to document what I’m learning and what I can build
 
 ## Let’s connect
 
-Have an idea, feedback, or an opportunity to collaborate? [Send me an email](mailto:samjakes844@gmail.com), or find me on [GitHub](https://github.com/JAKES010).
+Have an idea, feedback, or an opportunity to collaborate? [Send me an email](mailto:samjakes844@gmail.com), connect with me on [LinkedIn](https://www.linkedin.com/in/elaigwu-samuel-a0a043454/), or find me on [GitHub](https://github.com/JAKES010).
 
 <p align="center"><em>Learn consistently. Build responsibly. Earn trust through the work.</em></p>
