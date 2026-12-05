@@ -1,7 +1,12 @@
 <p align="center">
-  <h1 align="center">Hey, I'm JAKES010 👋</h1>
-  <p align="center"><strong>Aspiring Full-Stack Developer</strong></p>
-  <p align="center">Learning with purpose. Building with care. Growing into a developer people can trust.</p>
+  <img src="./assets/github-banner.svg" alt="JAKES010 — Full-stack developer in progress. Learning with purpose. Building with care." width="100%" />
+</p>
+
+<h1 align="center">Hey, I'm JAKES010 👋</h1>
+
+<p align="center">
+  <strong>Aspiring Full-Stack Developer</strong><br />
+  Learning with purpose. Building with care. Growing into a developer people can trust.
 </p>
 
 <p align="center">
@@ -12,49 +17,43 @@
 
 ---
 
-## My goal
+## A little about me
 
-I’m working toward becoming an **efficient, trustworthy developer**: someone who writes clear code, follows through, and builds software people can rely on. I’m currently learning full-stack development and turning what I learn into practical projects.
+I'm working toward becoming an efficient, trustworthy developer. I enjoy turning what I learn into practical projects, making interfaces easier to use, and understanding how the pieces of an application fit together.
 
-## What I’m focused on
+- Building responsive web experiences
+- Learning backend development, APIs, and databases
+- Practicing clear code, problem-solving, and thoughtful Git workflows
+- Improving by shipping projects and iterating on them
 
-- Building responsive, easy-to-use web interfaces
-- Learning how backend systems and databases fit together
-- Improving my problem-solving, clean-code habits, and use of Git
-- Practicing by building, reviewing, and improving real projects
+## What I'm learning
 
-## Tools & technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,go,react,nextjs,vue,tailwind,express,django,flask,fastapi,mysql,postgres,git,github,vscode,vercel&perline=9" alt="JavaScript, TypeScript, Python, Go, React, Next.js, Vue, Tailwind, Express, Django, Flask, FastAPI, MySQL, PostgreSQL, Git, GitHub, VS Code, and Vercel" />
+</p>
 
-<p align="center"><strong>Languages</strong><br />
-<img src="https://skillicons.dev/icons?i=js,ts,py,go" alt="JavaScript, TypeScript, Python, and Go" /></p>
+## Recent activity
 
-<p align="center"><strong>Frontend</strong><br />
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,tailwind" alt="React, Next.js, Vue, Angular, and Tailwind CSS" /></p>
+<p align="center">
+  <a href="https://github.com/JAKES010?tab=repositories">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=JAKES010&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=34d399&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" alt="GitHub contribution activity graph for JAKES010" width="100%" />
+  </a>
+</p>
 
-<p align="center"><strong>Backend</strong><br />
-<img src="https://skillicons.dev/icons?i=express,django,flask,fastapi" alt="Express, Django, Flask, and FastAPI" /></p>
-
-<p align="center"><strong>Databases</strong><br />
-<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL and PostgreSQL" /></p>
-
-<p align="center"><strong>Tools &amp; deployment</strong><br />
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, Visual Studio Code, and Vercel" /></p>
-
-<p align="center"><strong>Currently learning</strong><br />
-<img src="https://skillicons.dev/icons?i=html,css,nodejs" alt="HTML, CSS, and Node.js" /></p>
-
-## How I want to work
-
-> Understand the problem. Keep the solution clear. Deliver work others can depend on.
-
-I believe efficiency comes from making good decisions and keeping code understandable—not from rushing. I want every project to strengthen both my technical skills and the trust people can place in my work.
+See the full [contribution history](https://github.com/JAKES010?tab=overview) and [my repositories](https://github.com/JAKES010?tab=repositories) on GitHub.
 
 ## Projects
 
-I’m using my repositories to document what I’m learning and what I can build. Take a look at my [GitHub repositories](https://github.com/JAKES010?tab=repositories) to see my latest work.
+I use projects to turn new concepts into working software. Browse my [repositories](https://github.com/JAKES010?tab=repositories) for the latest work.
 
-## Let’s connect
+## How I like to build
 
-Have an idea, feedback, or an opportunity to collaborate? [Send me an email](mailto:samjakes844@gmail.com), connect with me on [LinkedIn](https://www.linkedin.com/in/elaigwu-samuel-a0a043454/), or find me on [GitHub](https://github.com/JAKES010).
+> Understand the problem. Keep the solution clear. Deliver work others can depend on.
+
+I believe efficiency comes from making good decisions and keeping code understandable. I want every project to strengthen both my skills and the trust people can place in my work.
+
+## Let's connect
+
+Have an idea, feedback, or an opportunity to collaborate? [Send me an email](mailto:samjakes844@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/elaigwu-samuel-a0a043454/).
 
 <p align="center"><em>Learn consistently. Build responsibly. Earn trust through the work.</em></p>
